@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "node_types": {
+    "Person": {
+      "name": "Person",
+      "properties": [],
+      "description": null
+    },
+    "Concept": {
+      "name": "Concept",
+      "properties": [],
+      "description": null
+    },
+    "Organization": {
+      "name": "Organization",
+      "properties": [],
+      "description": null
+    },
+    "Location": {
+      "name": "Location",
+      "properties": [],
+      "description": null
+    },
+    "Role": {
+      "name": "Role",
+      "properties": [],
+      "description": null
+    },
+    "TimePeriod": {
+      "name": "TimePeriod",
+      "properties": [],
+      "description": null
+    }
+  },
+  "relationships": {
+    "works_Person_Organization": {
+      "name": "works",
+      "source_type": "Person",
+      "target_type": "Organization",
+      "description": null
+    },
+    "hasRole_Person_Role": {
+      "name": "hasRole",
+      "source_type": "Person",
+      "target_type": "Role",
+      "description": null
+    },
+    "locatedIn_Organization_Location": {
+      "name": "locatedIn",
+      "source_type": "Organization",
+      "target_type": "Location",
+      "description": null
+    },
+    "hasSkill_Person_Concept": {
+      "name": "hasSkill",
+      "source_type": "Person",
+      "target_type": "Concept",
+      "description": null
+    },
+    "leads_Person_Concept": {
+      "name": "leads",
+      "source_type": "Person",
+      "target_type": "Concept",
+      "description": null
+    },
+    "isA_Person_Concept": {
+      "name": "isA",
+      "source_type": "Person",
+      "target_type": "Concept",
+      "description": null
+    }
+  }
+}

@@ -1,0 +1,53 @@
+<div class="container">
+  <header>
+    <h1>Universal Ontology Generator</h1>
+    <p>Enter any text below to generate a dynamic ontology schema and synthetic data.</p>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <textarea 
+        [(ngModel)]="inputText" 
+        placeholder="Paste your text here (e.g. 'SpaceX launched the Starship rocket...')"
+        rows="6">
+      </textarea>
+      <button (click)="generate()" [disabled]="isLoading || !inputText.trim()">
+        <span *ngIf="!isLoading">Generate Ontology</span>
+        <span *ngIf="isLoading">Processing (running AI logic)...</span>
+      </button>
+      <div *ngIf="error" class="error-message">
+        {{ error }}
+      </div>
+    </section>
+
+    <section *ngIf="result" class="results-section">
+      <div class="metrics">
+        <div class="metric">
+          <strong>Entities Found</strong>
+          <span>{{ result.entities_count }}</span>
+        </div>
+        <div class="metric">
+          <strong>Relations Interpreted</strong>
+          <span>{{ result.relations_count }}</span>
+        </div>
+      </div>
+
+      <div class="split-view">
+        <div class="col">
+          <h3>Inferred Schema (ontology.schema.json)</h3>
+          <pre>{{ prettyParams(result.schema_preview) }}</pre>
+          <div class="actions">
+            <span>Saved to: {{ result.schema_url }}</span>
+          </div>
+        </div>
+        <div class="col">
+          <h3>Synthetic Data (synthetic_data.json)</h3>
+          <pre>{{ prettyParams(result.data_preview) }}</pre>
+          <div class="actions">
+            <span>Saved to: {{ result.data_url }}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>

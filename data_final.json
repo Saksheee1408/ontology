@@ -1,0 +1,1399 @@
+[
+  {
+    "id": "organization:aurelia_technologies",
+    "type": "Organization",
+    "properties": {
+      "label": "Aurelia Technologies"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_software_development_consulting_company"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_software_development_consulting_company",
+    "type": "Concept",
+    "properties": {
+      "label": "a Software Development Consulting company"
+    },
+    "relations": {
+      "has": [
+        "concept:a_size",
+        "concept:200_500_employees"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_size",
+    "type": "Concept",
+    "properties": {
+      "label": "a size"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:200_500_employees",
+    "type": "Concept",
+    "properties": {
+      "label": "200-500 employees"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_organization",
+    "type": "Person",
+    "properties": {
+      "label": "The organization"
+    },
+    "relations": {
+      "operates": [
+        "concept:several_departments"
+      ]
+    }
+  },
+  {
+    "id": "concept:several_departments",
+    "type": "Concept",
+    "properties": {
+      "label": "several departments"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_ai_&_machine_learning_department",
+    "type": "Person",
+    "properties": {
+      "label": "The AI & Machine Learning department"
+    },
+    "relations": {
+      "led": [
+        "person:rajesh_kumar"
+      ],
+      "focuses": [
+        "concept:advanced_ai_solutions"
+      ]
+    }
+  },
+  {
+    "id": "person:rajesh_kumar",
+    "type": "Person",
+    "properties": {
+      "label": "Rajesh Kumar"
+    },
+    "relations": {
+      "isA": [
+        "role:a_senior_ai_engineer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_ai_&_machine_learning_department",
+        "organization:the_fintech_ai_team"
+      ],
+      "joined": [
+        "date:2020_03_15"
+      ],
+      "has": [
+        "date:8_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "organization:python"
+      ],
+      "works": [
+        "concept:the_fraud_detection_system_project"
+      ],
+      "reportsTo": [
+        "person:vikram_singh"
+      ]
+    }
+  },
+  {
+    "id": "concept:advanced_ai_solutions",
+    "type": "Concept",
+    "properties": {
+      "label": "Advanced AI solutions"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_full_stack_development_department",
+    "type": "Person",
+    "properties": {
+      "label": "The Full Stack Development department"
+    },
+    "relations": {
+      "led": [
+        "person:priya_sharma"
+      ]
+    }
+  },
+  {
+    "id": "person:priya_sharma",
+    "type": "Person",
+    "properties": {
+      "label": "Priya Sharma"
+    },
+    "relations": {
+      "isA": [
+        "role:a_senior_full_stack_developer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_full_stack_development_department",
+        "organization:the_healthcare_app_team"
+      ],
+      "joined": [
+        "date:2019_07_22"
+      ],
+      "has": [
+        "date:7_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "location:react"
+      ],
+      "works": [
+        "concept:the_patient_management_portal_project"
+      ],
+      "reportsTo": [
+        "person:vikram_singh"
+      ]
+    }
+  },
+  {
+    "id": "person:the_devops_&_cloud_department",
+    "type": "Person",
+    "properties": {
+      "label": "The DevOps & Cloud department"
+    },
+    "relations": {
+      "led": [
+        "person:amit_patel"
+      ],
+      "focuses": [
+        "concept:cloud_infrastructure"
+      ]
+    }
+  },
+  {
+    "id": "person:amit_patel",
+    "type": "Person",
+    "properties": {
+      "label": "Amit Patel"
+    },
+    "relations": {
+      "isA": [
+        "role:a_devops_engineer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_devops_&_cloud_department",
+        "organization:the_healthcare_app_team"
+      ],
+      "joined": [
+        "date:2021_02_10"
+      ],
+      "has": [
+        "date:5_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "location:docker"
+      ]
+    }
+  },
+  {
+    "id": "concept:cloud_infrastructure",
+    "type": "Concept",
+    "properties": {
+      "label": "Cloud infrastructure"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_quality_assurance_department",
+    "type": "Person",
+    "properties": {
+      "label": "The Quality Assurance department"
+    },
+    "relations": {
+      "led": [
+        "person:anjali_reddy"
+      ],
+      "focuses": [
+        "concept:testing_and_quality_assurance_processes"
+      ]
+    }
+  },
+  {
+    "id": "person:anjali_reddy",
+    "type": "Person",
+    "properties": {
+      "label": "Anjali Reddy"
+    },
+    "relations": {
+      "isA": [
+        "role:a_senior_qa_engineer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_quality_assurance_department",
+        "organization:the_healthcare_app_team"
+      ],
+      "joined": [
+        "date:2020_09_05"
+      ],
+      "has": [
+        "date:6_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "concept:selenium"
+      ],
+      "works": [
+        "concept:the_patient_management_portal_project"
+      ],
+      "reportsTo": [
+        "person:vikram_singh"
+      ]
+    }
+  },
+  {
+    "id": "concept:testing_and_quality_assurance_processes",
+    "type": "Concept",
+    "properties": {
+      "label": "Testing and quality assurance processes"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_project_management_department",
+    "type": "Person",
+    "properties": {
+      "label": "The Project Management department"
+    },
+    "relations": {
+      "led": [
+        "person:vikram_singh"
+      ],
+      "focuses": [
+        "concept:project_planning"
+      ]
+    }
+  },
+  {
+    "id": "person:vikram_singh",
+    "type": "Person",
+    "properties": {
+      "label": "Vikram Singh"
+    },
+    "relations": {
+      "isA": [
+        "role:a_senior_project_manager",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_project_management_department",
+        "organization:the_fintech_ai_team"
+      ],
+      "joined": [
+        "date:2018_11_20"
+      ],
+      "has": [
+        "date:10_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "norp:agile"
+      ],
+      "works": [
+        "concept:the_patient_management_portal_project"
+      ]
+    }
+  },
+  {
+    "id": "concept:project_planning",
+    "type": "Concept",
+    "properties": {
+      "label": "Project planning"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_company",
+    "type": "Person",
+    "properties": {
+      "label": "The company"
+    },
+    "relations": {
+      "utilizes": [
+        "concept:various_technologies",
+        "organization:python,_react"
+      ]
+    }
+  },
+  {
+    "id": "concept:various_technologies",
+    "type": "Concept",
+    "properties": {
+      "label": "various technologies"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:python,_react",
+    "type": "Organization",
+    "properties": {
+      "label": "Python, React"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:python",
+    "type": "Organization",
+    "properties": {
+      "label": "Python"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_programming_language"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_programming_language",
+    "type": "Concept",
+    "properties": {
+      "label": "a Programming Language"
+    },
+    "relations": {}
+  },
+  {
+    "id": "location:react",
+    "type": "Location",
+    "properties": {
+      "label": "React"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_frontend_framework"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_frontend_framework",
+    "type": "Concept",
+    "properties": {
+      "label": "a Frontend Framework"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:tensorflow",
+    "type": "Organization",
+    "properties": {
+      "label": "TensorFlow"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_ai_framework"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_ai_framework",
+    "type": "Concept",
+    "properties": {
+      "label": "a AI Framework"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:amazon_web_services",
+    "type": "Organization",
+    "properties": {
+      "label": "Amazon Web Services"
+    },
+    "relations": {
+      "isA": [
+        "person:a_cloud_platform"
+      ]
+    }
+  },
+  {
+    "id": "person:a_cloud_platform",
+    "type": "Person",
+    "properties": {
+      "label": "a Cloud Platform"
+    },
+    "relations": {}
+  },
+  {
+    "id": "location:docker",
+    "type": "Location",
+    "properties": {
+      "label": "Docker"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_containerization"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_containerization",
+    "type": "Concept",
+    "properties": {
+      "label": "a Containerization"
+    },
+    "relations": {}
+  },
+  {
+    "id": "location:node.js",
+    "type": "Location",
+    "properties": {
+      "label": "Node.js"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_runtime_environment"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_runtime_environment",
+    "type": "Concept",
+    "properties": {
+      "label": "a Runtime Environment"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:mongodb",
+    "type": "Person",
+    "properties": {
+      "label": "MongoDB"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_database"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_database",
+    "type": "Concept",
+    "properties": {
+      "label": "a Database"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:kubernetes",
+    "type": "Organization",
+    "properties": {
+      "label": "Kubernetes"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_container_orchestration"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_container_orchestration",
+    "type": "Concept",
+    "properties": {
+      "label": "a Container Orchestration"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:finbank_solutions",
+    "type": "Person",
+    "properties": {
+      "label": "FinBank Solutions"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_client"
+      ],
+      "is": [
+        "concept:the_finance_industry"
+      ]
+    }
+  },
+  {
+    "id": "concept:a_client",
+    "type": "Concept",
+    "properties": {
+      "label": "a client"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_finance_industry",
+    "type": "Concept",
+    "properties": {
+      "label": "the Finance industry"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_contact_person",
+    "type": "Person",
+    "properties": {
+      "label": "The contact person"
+    },
+    "relations": {
+      "isA": [
+        "person:sanjay_malhotra",
+        "concept:dr._anjali_nair",
+        "person:rohit_gupta",
+        "person:kavita_deshmukh"
+      ]
+    }
+  },
+  {
+    "id": "person:sanjay_malhotra",
+    "type": "Person",
+    "properties": {
+      "label": "Sanjay Malhotra"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:medicare_systems",
+    "type": "Organization",
+    "properties": {
+      "label": "MediCare Systems"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_client"
+      ],
+      "is": [
+        "concept:the_healthcare_industry"
+      ]
+    }
+  },
+  {
+    "id": "concept:the_healthcare_industry",
+    "type": "Concept",
+    "properties": {
+      "label": "the Healthcare industry"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:dr._anjali_nair",
+    "type": "Concept",
+    "properties": {
+      "label": "Dr. Anjali Nair"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_retail_industry",
+    "type": "Person",
+    "properties": {
+      "label": "the Retail industry"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_client"
+      ],
+      "is": [
+        "person:the_retail_industry"
+      ]
+    }
+  },
+  {
+    "id": "person:rohit_gupta",
+    "type": "Person",
+    "properties": {
+      "label": "Rohit Gupta"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:edunext_learning",
+    "type": "Person",
+    "properties": {
+      "label": "EduNext Learning"
+    },
+    "relations": {
+      "isA": [
+        "concept:a_client"
+      ],
+      "is": [
+        "concept:the_education_industry"
+      ]
+    }
+  },
+  {
+    "id": "concept:the_education_industry",
+    "type": "Concept",
+    "properties": {
+      "label": "the Education industry"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:kavita_deshmukh",
+    "type": "Person",
+    "properties": {
+      "label": "Kavita Deshmukh"
+    },
+    "relations": {
+      "isA": [
+        "role:a_mid_level_ai_engineer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_ai_&_machine_learning_department",
+        "organization:the_fintech_ai_team"
+      ],
+      "joined": [
+        "date:2022_01_10"
+      ],
+      "has": [
+        "date:4_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "organization:python"
+      ],
+      "works": [
+        "concept:the_fraud_detection_system_project"
+      ],
+      "reportsTo": [
+        "person:rajesh_kumar"
+      ]
+    }
+  },
+  {
+    "id": "person:the_fraud_detection_system_project",
+    "type": "Person",
+    "properties": {
+      "label": "The Fraud Detection System project"
+    },
+    "relations": {
+      "isA": [
+        "concept:ai_powered_system"
+      ]
+    }
+  },
+  {
+    "id": "concept:ai_powered_system",
+    "type": "Concept",
+    "properties": {
+      "label": "AI-powered system"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:real_time",
+    "type": "Person",
+    "properties": {
+      "label": "real-time"
+    },
+    "relations": {
+      "is": [
+        "location:progress"
+      ]
+    }
+  },
+  {
+    "id": "location:progress",
+    "type": "Location",
+    "properties": {
+      "label": "Progress"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:this_project",
+    "type": "Person",
+    "properties": {
+      "label": "This project"
+    },
+    "relations": {
+      "uses": [
+        "organization:python",
+        "location:react"
+      ]
+    }
+  },
+  {
+    "id": "person:the_patient_management_portal_project",
+    "type": "Person",
+    "properties": {
+      "label": "The Patient Management Portal project"
+    },
+    "relations": {
+      "isA": [
+        "concept:web"
+      ]
+    }
+  },
+  {
+    "id": "concept:web",
+    "type": "Concept",
+    "properties": {
+      "label": "Web"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:appointments",
+    "type": "Person",
+    "properties": {
+      "label": "appointments"
+    },
+    "relations": {
+      "is": [
+        "location:progress"
+      ]
+    }
+  },
+  {
+    "id": "person:the_retail_analytics_dashboard_project",
+    "type": "Person",
+    "properties": {
+      "label": "The Retail Analytics Dashboard project"
+    },
+    "relations": {
+      "isA": [
+        "concept:analytics_dashboard"
+      ],
+      "is": [
+        "concept:retail_sales"
+      ]
+    }
+  },
+  {
+    "id": "concept:analytics_dashboard",
+    "type": "Concept",
+    "properties": {
+      "label": "Analytics dashboard"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:retail_sales",
+    "type": "Concept",
+    "properties": {
+      "label": "retail sales"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:the_e_learning_platform_project",
+    "type": "Person",
+    "properties": {
+      "label": "The E-Learning Platform project"
+    },
+    "relations": {
+      "isA": [
+        "concept:full_featured_e_learning_platform"
+      ],
+      "is": [
+        "concept:video_streaming"
+      ]
+    }
+  },
+  {
+    "id": "concept:full_featured_e_learning_platform",
+    "type": "Concept",
+    "properties": {
+      "label": "Full-featured e-learning platform"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:video_streaming",
+    "type": "Concept",
+    "properties": {
+      "label": "video streaming"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:the_fintech_ai_team",
+    "type": "Organization",
+    "properties": {
+      "label": "The FinTech AI Team"
+    },
+    "relations": {
+      "is": [
+        "concept:its_assigned_project"
+      ]
+    }
+  },
+  {
+    "id": "concept:its_assigned_project",
+    "type": "Concept",
+    "properties": {
+      "label": "its assigned project"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:the_healthcare_app_team",
+    "type": "Organization",
+    "properties": {
+      "label": "The Healthcare App Team"
+    },
+    "relations": {
+      "is": [
+        "concept:its_assigned_project"
+      ]
+    }
+  },
+  {
+    "id": "organization:the_retail_analytics_team",
+    "type": "Organization",
+    "properties": {
+      "label": "The Retail Analytics Team"
+    },
+    "relations": {
+      "is": [
+        "concept:its_assigned_project"
+      ]
+    }
+  },
+  {
+    "id": "person:the_aws_solutions_architect",
+    "type": "Person",
+    "properties": {
+      "label": "The AWS Solutions Architect"
+    },
+    "relations": {
+      "issued": [
+        "organization:amazon_web_services"
+      ]
+    }
+  },
+  {
+    "id": "person:the_tensorflow_developer_certificate",
+    "type": "Person",
+    "properties": {
+      "label": "The TensorFlow Developer Certificate"
+    },
+    "relations": {
+      "issued": [
+        "organization:google"
+      ]
+    }
+  },
+  {
+    "id": "organization:google",
+    "type": "Organization",
+    "properties": {
+      "label": "Google"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:the_project_management_professional",
+    "type": "Organization",
+    "properties": {
+      "label": "The Project Management Professional"
+    },
+    "relations": {
+      "issued": [
+        "organization:pmi"
+      ]
+    }
+  },
+  {
+    "id": "organization:pmi",
+    "type": "Organization",
+    "properties": {
+      "label": "PMI"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:the_certified_scrummaster",
+    "type": "Organization",
+    "properties": {
+      "label": "The Certified ScrumMaster"
+    },
+    "relations": {
+      "issued": [
+        "person:scrum_alliance"
+      ]
+    }
+  },
+  {
+    "id": "person:scrum_alliance",
+    "type": "Person",
+    "properties": {
+      "label": "Scrum Alliance"
+    },
+    "relations": {}
+  },
+  {
+    "id": "role:a_senior_ai_engineer",
+    "type": "Role",
+    "properties": {
+      "label": "a Senior AI Engineer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_ai_&_machine_learning_department",
+    "type": "Concept",
+    "properties": {
+      "label": "the AI & Machine Learning department"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2020_03_15",
+    "type": "DATE",
+    "properties": {
+      "label": "2020-03-15"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:8_years",
+    "type": "DATE",
+    "properties": {
+      "label": "8 years"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:experience",
+    "type": "Concept",
+    "properties": {
+      "label": "experience"
+    },
+    "relations": {}
+  },
+  {
+    "id": "role:a_senior_full_stack_developer",
+    "type": "Role",
+    "properties": {
+      "label": "a Senior Full Stack Developer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_full_stack_development_department",
+    "type": "Concept",
+    "properties": {
+      "label": "the Full Stack Development department"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2019_07_22",
+    "type": "DATE",
+    "properties": {
+      "label": "2019-07-22"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:7_years",
+    "type": "DATE",
+    "properties": {
+      "label": "7 years"
+    },
+    "relations": {}
+  },
+  {
+    "id": "role:a_devops_engineer",
+    "type": "Role",
+    "properties": {
+      "label": "a DevOps Engineer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_devops_&_cloud_department",
+    "type": "Concept",
+    "properties": {
+      "label": "the DevOps & Cloud department"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2021_02_10",
+    "type": "DATE",
+    "properties": {
+      "label": "2021-02-10"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:5_years",
+    "type": "DATE",
+    "properties": {
+      "label": "5 years"
+    },
+    "relations": {}
+  },
+  {
+    "id": "role:a_senior_qa_engineer",
+    "type": "Role",
+    "properties": {
+      "label": "a Senior QA Engineer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_quality_assurance_department",
+    "type": "Concept",
+    "properties": {
+      "label": "the Quality Assurance department"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2020_09_05",
+    "type": "DATE",
+    "properties": {
+      "label": "2020-09-05"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:6_years",
+    "type": "DATE",
+    "properties": {
+      "label": "6 years"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:selenium",
+    "type": "Concept",
+    "properties": {
+      "label": "Selenium"
+    },
+    "relations": {}
+  },
+  {
+    "id": "role:a_senior_project_manager",
+    "type": "Role",
+    "properties": {
+      "label": "a Senior Project Manager"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_project_management_department",
+    "type": "Concept",
+    "properties": {
+      "label": "the Project Management department"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2018_11_20",
+    "type": "DATE",
+    "properties": {
+      "label": "2018-11-20"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:10_years",
+    "type": "DATE",
+    "properties": {
+      "label": "10 years"
+    },
+    "relations": {}
+  },
+  {
+    "id": "norp:agile",
+    "type": "NORP",
+    "properties": {
+      "label": "Agile"
+    },
+    "relations": {}
+  },
+  {
+    "id": "role:a_mid_level_ai_engineer",
+    "type": "Role",
+    "properties": {
+      "label": "a Mid-Level AI Engineer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2022_01_10",
+    "type": "DATE",
+    "properties": {
+      "label": "2022-01-10"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:4_years",
+    "type": "DATE",
+    "properties": {
+      "label": "4 years"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:rahul_verma",
+    "type": "Person",
+    "properties": {
+      "label": "Rahul Verma"
+    },
+    "relations": {
+      "isA": [
+        "role:a_mid_level_full_stack_developer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_full_stack_development_department",
+        "organization:the_healthcare_app_team"
+      ],
+      "joined": [
+        "date:2021_05_15"
+      ],
+      "has": [
+        "date:5_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "location:react"
+      ],
+      "works": [
+        "concept:the_patient_management_portal_project"
+      ],
+      "reportsTo": [
+        "person:priya_sharma"
+      ]
+    }
+  },
+  {
+    "id": "role:a_mid_level_full_stack_developer",
+    "type": "Role",
+    "properties": {
+      "label": "a Mid-Level Full Stack Developer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2021_05_15",
+    "type": "DATE",
+    "properties": {
+      "label": "2021-05-15"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:neha_gupta",
+    "type": "Person",
+    "properties": {
+      "label": "Neha Gupta"
+    },
+    "relations": {
+      "isA": [
+        "role:a_junior_qa_engineer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_quality_assurance_department",
+        "organization:the_healthcare_app_team"
+      ],
+      "joined": [
+        "date:2022_07_20"
+      ],
+      "has": [
+        "date:2_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "organization:manual_testing,_selenium"
+      ],
+      "works": [
+        "concept:the_patient_management_portal_project"
+      ],
+      "reportsTo": [
+        "person:anjali_reddy"
+      ]
+    }
+  },
+  {
+    "id": "role:a_junior_qa_engineer",
+    "type": "Role",
+    "properties": {
+      "label": "a Junior QA Engineer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2022_07_20",
+    "type": "DATE",
+    "properties": {
+      "label": "2022-07-20"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2_years",
+    "type": "DATE",
+    "properties": {
+      "label": "2 years"
+    },
+    "relations": {}
+  },
+  {
+    "id": "organization:manual_testing,_selenium",
+    "type": "Organization",
+    "properties": {
+      "label": "Manual Testing, Selenium"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:arjun_nair",
+    "type": "Person",
+    "properties": {
+      "label": "Arjun Nair"
+    },
+    "relations": {
+      "isA": [
+        "role:a_junior_full_stack_developer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_full_stack_development_department",
+        "organization:the_retail_analytics_team"
+      ],
+      "joined": [
+        "date:2022_03_10"
+      ],
+      "has": [
+        "date:3_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "location:react"
+      ],
+      "works": [
+        "concept:the_retail_analytics_dashboard_project"
+      ],
+      "reportsTo": [
+        "person:priya_sharma"
+      ]
+    }
+  },
+  {
+    "id": "role:a_junior_full_stack_developer",
+    "type": "Role",
+    "properties": {
+      "label": "a Junior Full Stack Developer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2022_03_10",
+    "type": "DATE",
+    "properties": {
+      "label": "2022-03-10"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:3_years",
+    "type": "DATE",
+    "properties": {
+      "label": "3 years"
+    },
+    "relations": {}
+  },
+  {
+    "id": "person:sneha_kapoor",
+    "type": "Person",
+    "properties": {
+      "label": "Sneha Kapoor"
+    },
+    "relations": {
+      "isA": [
+        "role:a_junior_ai_engineer",
+        "concept:a_member"
+      ],
+      "is": [
+        "concept:the_ai_&_machine_learning_department",
+        "organization:the_fintech_ai_team"
+      ],
+      "joined": [
+        "date:2022_11_15"
+      ],
+      "has": [
+        "date:2_years",
+        "concept:experience"
+      ],
+      "hasSkill": [
+        "organization:python"
+      ],
+      "works": [
+        "concept:the_fraud_detection_system_project"
+      ],
+      "reportsTo": [
+        "person:rajesh_kumar"
+      ]
+    }
+  },
+  {
+    "id": "role:a_junior_ai_engineer",
+    "type": "Role",
+    "properties": {
+      "label": "a Junior AI Engineer"
+    },
+    "relations": {}
+  },
+  {
+    "id": "date:2022_11_15",
+    "type": "DATE",
+    "properties": {
+      "label": "2022-11-15"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_fraud_detection_system_project",
+    "type": "Concept",
+    "properties": {
+      "label": "the Fraud Detection System project"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:a_member",
+    "type": "Concept",
+    "properties": {
+      "label": "a member"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_patient_management_portal_project",
+    "type": "Concept",
+    "properties": {
+      "label": "the Patient Management Portal project"
+    },
+    "relations": {}
+  },
+  {
+    "id": "concept:the_retail_analytics_dashboard_project",
+    "type": "Concept",
+    "properties": {
+      "label": "the Retail Analytics Dashboard project"
+    },
+    "relations": {}
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "description": "Universal Ontology Schema",
+  "node_types": {
+    "Organization": {
+      "properties": {
+        "name": "string",
+        "industry": "string"
+      }
+    },
+    "Department": {
+      "properties": {
+        "name": "string",
+        "head": "string"
+      }
+    },
+    "Role": {
+      "properties": {
+        "title": "string",
+        "department": "string"
+      }
+    },
+    "Project": {
+      "properties": {
+        "name": "string",
+        "status": "string"
+      }
+    },
+    "Person": {
+      "properties": {
+        "name": "string",
+        "email": "string"
+      }
+    },
+    "Team": {
+      "properties": {
+        "name": "string"
+      }
+    },
+    "Client": {
+      "properties": {
+        "name": "string"
+      }
+    },
+    "Technology": {
+      "properties": {
+        "name": "string"
+      }
+    }
+  },
+  "relationships": {
+    "BELONGS_TO": {
+      "from": "Person",
+      "to": "Department"
+    },
+    "WORKS_ON": {
+      "from": "Person",
+      "to": "Project"
+    },
+    "LEADS": {
+      "from": "Person",
+      "to": "Project"
+    },
+    "REPORTS_TO": {
+      "from": "Person",
+      "to": "Person"
+    },
+    "USES_TECHNOLOGY": {
+      "from": "Project",
+      "to": "Technology"
+    }
+  }
+}

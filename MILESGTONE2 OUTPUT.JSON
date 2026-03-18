@@ -1,0 +1,490 @@
+{
+  "interpreted_relations": [
+    {
+      "subject": "Hospital Information Systems",
+      "semantic_intent": "TypeDefinition",
+      "proposed_relation": "is_a",
+      "object": "a multi-specialty healthcare organization",
+      "confidence": 0.9,
+      "rationale": "The raw signal 'is' indicates a definitional relationship between 'Hospital Information Systems' and 'a multi-specialty healthcare organization', suggesting that the subject is a type of the object.",
+      "status": "current",
+      "source_relation_id": "R1"
+    },
+    {
+      "subject": "the Cardiology department",
+      "semantic_intent": "Leadership",
+      "proposed_relation": "led_by",
+      "object": "Dr. Anil Mehta",
+      "confidence": 0.9,
+      "rationale": "The raw signal 'led by' indicates a leadership role, suggesting that Dr. Anil Mehta is the head of the Cardiology department.",
+      "status": "historical",
+      "source_relation_id": "R2"
+    },
+    {
+      "subject": "the hospital",
+      "semantic_intent": "SkillAssociation",
+      "proposed_relation": "uses",
+      "object": "technologies",
+      "confidence": 0.9,
+      "rationale": "The raw signal 'uses' indicates a relationship where the subject 'the hospital' utilizes or applies 'technologies', which aligns with the SkillAssociation intent.",
+      "status": "current",
+      "source_relation_id": "R3"
+    },
+    {
+      "subject": "the hospital",
+      "semantic_intent": "SkillAssociation",
+      "proposed_relation": "uses",
+      "object": "Electronic Medical Records,",
+      "confidence": 0.9,
+      "rationale": "The raw signal 'uses technologies as' indicates that the hospital has a skill or expertise in using Electronic Medical Records, which aligns with the SkillAssociation intent.",
+      "status": "current",
+      "source_relation_id": "R4"
+    },
+    {
+      "subject": "key projects",
+      "semantic_intent": "ProjectAssignment",
+      "proposed_relation": "includes",
+      "object": "the AI-Based Disease Prediction System",
+      "confidence": 0.8,
+      "rationale": "The raw signal 'include' suggests that 'key projects' has a relationship with 'the AI-Based Disease Prediction System' where the latter is part of or belongs to the former, which aligns with the ProjectAssignment intent.",
+      "status": "current",
+      "source_relation_id": "R5"
+    },
+    {
+      "subject": "key projects",
+      "semantic_intent": "ProjectAssignment",
+      "proposed_relation": "includes_in",
+      "object": "Progress",
+      "confidence": 0.8,
+      "rationale": "The raw signal 'include System In' suggests a relationship where 'key projects' are being assigned or associated with 'Progress', which aligns with the ProjectAssignment intent.",
+      "status": "current",
+      "source_relation_id": "R6"
+    },
+    {
+      "subject": "major partners",
+      "semantic_intent": "Partnership",
+      "proposed_relation": "partner_with",
+      "object": "MediLife Insurance",
+      "confidence": 0.8,
+      "rationale": "The raw signal 'include' in the context of 'major partners' and 'MediLife Insurance' suggests a collaborative or associative relationship, which aligns with the Partnership intent.",
+      "status": "current",
+      "source_relation_id": "R7"
+    }
+  ],
+  "entities": [
+    {
+      "id": "E1",
+      "label": "YZ Care Hospital",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E2",
+      "label": "Pune",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E3",
+      "label": "India",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E4",
+      "label": "2012",
+      "type": "DATE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E5",
+      "label": "approximately 300–600",
+      "type": "CARDINAL",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E6",
+      "label": "Cardiology",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E7",
+      "label": "General Medicine, Diagnostics",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E8",
+      "label": "Digital Health",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E9",
+      "label": "Hospital Administration",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E10",
+      "label": "Cardiology",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E11",
+      "label": "Anil Mehta",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E12",
+      "label": "Neurology",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E13",
+      "label": "Shweta Kulkarni",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E14",
+      "label": "Rohan Iyer",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E15",
+      "label": "Neelam Deshpande",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E16",
+      "label": "Sameer Joshi",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E17",
+      "label": "Digital Health",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E18",
+      "label": "Hospital Administration",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E19",
+      "label": "Pooja Kulkarni",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E20",
+      "label": "Electronic Medical Records,",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E21",
+      "label": "Hospital Information Systems",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E22",
+      "label": "React",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E23",
+      "label": "PostgreSQL",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E24",
+      "label": "Amazon Web Services",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E25",
+      "label": "Docker",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E26",
+      "label": "the Patient Management System",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E27",
+      "label": "Progress",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E28",
+      "label": "React",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E29",
+      "label": "Java",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E30",
+      "label": "PostgreSQL",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E31",
+      "label": "AI",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E32",
+      "label": "Progress",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E33",
+      "label": "the Telemedicine Platform (Completed",
+      "type": "LAW",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E34",
+      "label": "React",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E35",
+      "label": "Node.js",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E36",
+      "label": "Docker",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E37",
+      "label": "MediLife Insurance",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E38",
+      "label": "Mumbai",
+      "type": "GPE",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E39",
+      "label": "Rohit Bansal",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E40",
+      "label": "HealthFirst Diagnostics",
+      "type": "ORG",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E41",
+      "label": "Pune",
+      "type": "LOC",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E42",
+      "label": "Nitin Patil",
+      "type": "PERSON",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E43",
+      "label": "a multi-specialty healthcare organization",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E44",
+      "label": "approximately 300–600 employees",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E45",
+      "label": "operating departments",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E46",
+      "label": "Orthopedics",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E47",
+      "label": "General Medicine",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E48",
+      "label": "Diagnostics",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E49",
+      "label": "IT",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E50",
+      "label": "the Cardiology department",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E51",
+      "label": "Dr. Anil Mehta",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E52",
+      "label": "Dr. Shweta Kulkarni",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E53",
+      "label": "Dr. Rohan Iyer",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E54",
+      "label": "Dr. Neelam Deshpande",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E55",
+      "label": "Dr. Sameer Joshi",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E56",
+      "label": "Akash Verma",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E57",
+      "label": "the hospital",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E58",
+      "label": "technologies",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E59",
+      "label": "Electronic Medical Records",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E60",
+      "label": "Python",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E61",
+      "label": "key projects",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E62",
+      "label": "the AI-Based Disease Prediction System",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E63",
+      "label": "AWS",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E64",
+      "label": "the Telemedicine Platform",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E65",
+      "label": "(Completed",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E66",
+      "label": "major partners",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E67",
+      "label": "contact Rohit Bansal",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E68",
+      "label": "contact",
+      "type": "Concept",
+      "source_sentence": "S1"
+    },
+    {
+      "id": "E69",
+      "label": "Dr. Nitin Patil",
+      "type": "Concept",
+      "source_sentence": "S1"
+    }
+  ]
+}
